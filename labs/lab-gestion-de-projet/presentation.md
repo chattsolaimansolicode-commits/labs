@@ -32,7 +32,7 @@ style: |
 
 De **l’idée au résultat** : organiser le travail pour réussir.
 
-**Étudiant :** Omar Mouttalie
+**Étudiant :** solaiman chatt
 
 **Encadrant :** ES-SARRAJ Fouad
 

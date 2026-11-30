@@ -33,7 +33,7 @@ style: |
 
 ### Organiser, prioriser et suivre le travail
 
-**Présenté par** : Ahmed El Morabiti  
+**Présenté par** : solaiman chatt
 **Encadré par** : ES-SARRAJ FOUAD
 
 *Lab de gestion du temps · Projet portail e-sport*
