@@ -38,8 +38,6 @@ De **l’idée au résultat** : organiser le travail pour réussir.
 
 **Établissement :** OFPPT / Solicode
 
-> Aujourd’hui, je vais présenter les bases de la gestion de projet et les méthodes pour réussir.
-
 ---
 
 ## 01 · Introduction
@@ -50,8 +48,6 @@ De **l’idée au résultat** : organiser le travail pour réussir.
 - Chaque projet dispose de **temps, de budget et de ressources limités**.
 - Sans organisation, même une bonne idée peut échouer.
 - La gestion de projet transforme les **objectifs en résultats concrets**.
-
-> La gestion de projet permet de transformer une idée en un résultat organisé et réalisable.
 
 ---
 
@@ -65,8 +61,6 @@ De **l’idée au résultat** : organiser le travail pour réussir.
 4. **Solutions** — découvrir les bonnes pratiques
 5. **Conclusion** — retenir les idées essentielles
 
-> Je vais commencer par définir la gestion de projet, puis présenter ses difficultés et les solutions possibles.
-
 ---
 
 ## 03 · Définition
@@ -78,8 +72,6 @@ La gestion de projet consiste à appliquer des **connaissances, des compétences
 - **Projet :** travail temporaire avec un début, une fin et un résultat unique.
 - **Gestion de projet :** planifier, organiser et contrôler ce travail.
 - **Objectif :** respecter le **périmètre, les délais et les coûts**.
-
-> En bref, gérer un projet, c’est organiser les étapes et les ressources pour atteindre un objectif précis.
 
 ---
 
@@ -97,8 +89,6 @@ La gestion de projet consiste à appliquer des **connaissances, des compétences
 
 L’équilibre entre ces éléments est essentiel à la réussite du projet.
 
-> Ces éléments sont liés : modifier l’un peut avoir un impact sur les autres.
-
 ---
 
 <!-- _class: problem -->
@@ -110,8 +100,6 @@ L’équilibre entre ces éléments est essentiel à la réussite du projet.
 > **Comment livrer un projet dans les délais, respecter le budget et répondre aux attentes malgré les imprévus et la complexité ?**
 
 De nombreux projets se terminent encore par des **retards, des dépassements de budget ou des résultats insatisfaisants**.
-
-> La difficulté principale est de respecter les objectifs tout en faisant face aux imprévus.
 
 ---
 
@@ -130,8 +118,6 @@ De nombreux projets se terminent encore par des **retards, des dépassements de 
 | **Estimations irréalistes** | Retards et dépassements du budget |
 | **Faible implication** | Résistance et manque de soutien |
 
-> La plupart de ces problèmes peuvent être évités grâce à une meilleure organisation.
-
 ---
 
 ## 05 · Solutions
@@ -146,8 +132,6 @@ De nombreux projets se terminent encore par des **retards, des dépassements de 
 
 *Ces phases permettent de clarifier les objectifs, de mieux estimer le travail et de limiter les changements.*
 
-> Un projet avance plus clairement lorsqu’il suit des phases bien définies.
-
 ---
 
 ## 05 · Solutions
@@ -161,8 +145,6 @@ De nombreux projets se terminent encore par des **retards, des dépassements de 
 | **Changement** | Contrôlé formellement | Facilement intégré | Organisé et encadré |
 
 Le choix dépend du **niveau d’incertitude** du projet.
-
-> Il n’existe pas une seule méthode idéale : il faut choisir selon les besoins du projet.
 
 ---
 
@@ -181,8 +163,6 @@ Le choix dépend du **niveau d’incertitude** du projet.
 - **Contrôle des changements** : éviter l’élargissement du périmètre.
 - **Rétrospectives** : améliorer le travail de l’équipe.
 
-> Ces outils facilitent le suivi, la communication et la répartition des responsabilités.
-
 ---
 
 ## 05 · Solutions
@@ -198,8 +178,6 @@ Le choix dépend du **niveau d’incertitude** du projet.
 | Estimations irréalistes | Estimations détaillées et marge de sécurité |
 | Faible implication | Analyse des parties prenantes et participation précoce |
 
-> Chaque difficulté peut être traitée par une action adaptée et planifiée.
-
 ---
 
 ## 05 · Solutions
@@ -213,8 +191,6 @@ Le choix dépend du **niveau d’incertitude** du projet.
 | **Exécution** | Suivre le programme et adapter l’itinéraire si nécessaire |
 | **Suivi** | Contrôler les dépenses et informer le groupe |
 | **Clôture** | Partager les frais et identifier les améliorations |
-
-> Même un simple voyage peut être organisé comme un projet, en suivant les mêmes étapes.
 
 ---
 
@@ -230,5 +206,3 @@ Le choix dépend du **niveau d’incertitude** du projet.
 - Une méthode adaptée, un bon suivi et une communication claire favorisent la réussite.
 
 **Merci pour votre attention. Des questions ?**
-
-> Pour conclure, la réussite d’un projet repose sur l’organisation, la communication et l’adaptation. Merci pour votre attention.

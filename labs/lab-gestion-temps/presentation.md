@@ -3,7 +3,7 @@ marp: true
 theme: default
 paginate: true
 lang: fr-FR
-title: Gestion du temps — organiser un projet e-sport
+title: Gestion du temps — Projet Real Estate Portal
 style: |
   section {
     font-family: "Aptos", "Arial", sans-serif;
@@ -23,10 +23,10 @@ style: |
 ---
 
 <!-- _paginate: false -->
-<!-- Note: Bonjour à tous. Aujourd'hui, je vais vous présenter notre Lab sur la gestion du temps et son importance dans la réussite d'un projet. -->
+<!-- Note: Bonjour à tous. Aujourd'hui, je vais vous présenter notre travail sur la gestion du temps et son importance dans la réalisation de notre projet Real Estate Portal. -->
 
 <div class="logos" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:32px">
-<img src="images/ofppt.png"><img src="images/solicode.png">
+<img src="images/ofppt-logo.png"><img src="images/solicode.png">
 </div>
 
 # Gérer son temps pour réussir un projet
@@ -34,98 +34,100 @@ style: |
 ### Organiser, prioriser et suivre le travail
 
 **Présenté par** : solaiman chatt
+
 **Encadré par** : ES-SARRAJ FOUAD
 
-*Lab de gestion du temps · Projet portail e-sport*
+*Lab de gestion du temps · Projet Real Estate Portal*
 
 ---
 
-<!-- Note: Voici les différentes étapes que nous allons suivre, de la planification jusqu'au bilan du travail. -->
+<!-- Note: Voici les différentes étapes que nous allons suivre pour comprendre comment organiser et suivre le travail dans notre projet immobilier. -->
 
 ## Parcours de la présentation
 
 1. Comprendre la gestion du temps et ses notions clés
-2. Découper le projet en tâches et fixer les priorités
+2. Découper le projet Real Estate Portal en tâches
 3. Estimer les durées et construire un planning
-4. Suivre le travail, comparer les temps et réagir aux imprévus
-5. Retenir les pratiques utiles pour respecter les délais
+4. Suivre le travail et gérer les imprévus
+5. Retenir les bonnes pratiques pour respecter les délais
 
 ---
 
-<!-- Note: La gestion du temps nous aide à organiser les fonctionnalités du portail e-sport et à respecter les délais. -->
+<!-- Note: Notre projet Real Estate Portal consiste à développer une plateforme de gestion immobilière. Une bonne organisation nous permet de réaliser ses fonctionnalités dans les délais. -->
 
 ## Pourquoi gérer son temps ?
 
-Le portail e-sport doit permettre d'**afficher** les jeux et d'en **ajouter** avec leur plateforme.
+Le projet **Real Estate Portal** vise à développer une plateforme de gestion immobilière.
 
-- Le travail comprend une interface, des échanges avec une API et un stockage JSON.
-- Sans organisation, une tâche oubliée ou mal estimée peut retarder l'ensemble.
-- Un planning rend visibles les étapes, les responsables, les durées et les échéances.
+- Le projet comprend la gestion des biens immobiliers et des informations associées.
+- Il nécessite une interface utilisateur, une base de données et un traitement des données.
+- Plusieurs éléments doivent être organisés : les agents, les biens immobiliers et les types de biens.
+- Sans planification, les tâches peuvent prendre plus de temps que prévu.
 
-> **But :** livrer les fonctions demandées dans le délai prévu, avec un suivi clair.
+> **But :** développer les fonctionnalités demandées tout en respectant les délais et la qualité du projet.
 
 ---
 
-<!-- Note: Pour bien organiser le travail, il faut maîtriser quelques notions essentielles de gestion du temps. -->
+<!-- Note: Avant de commencer, il est important de comprendre les notions essentielles qui nous aident à organiser notre travail. -->
 
 ## Les notions essentielles
 
-| Notion | Sens pratique | Exemple pour le portail |
+| Notion | Sens pratique | Exemple pour notre projet |
 |---|---|---|
-| **Priorité** | Importance relative d'une tâche | Faire fonctionner l'ajout avant les finitions visuelles |
-| **Estimation** | Durée prévue avant de commencer | Prévoir 2 h pour le formulaire et sa validation |
-| **Planning** | Tâches ordonnées dans le temps | Répartir le travail sur cinq séances |
-| **Délai** | Date ou heure limite | Remettre la version finale à la date convenue |
-| **Suivi** | Comparaison du prévu et du réalisé | Noter l'état et le temps utilisé après chaque tâche |
-| **Imprévu** | Événement qui modifie le plan | Corriger un format de données inattendu |
+| **Priorité** | Importance d'une tâche | Développer l'ajout d'un bien immobilier |
+| **Estimation** | Durée prévue | Prévoir du temps pour créer le formulaire |
+| **Planning** | Organisation des tâches | Répartir le développement sur plusieurs séances |
+| **Délai** | Date limite | Respecter la date de livraison |
+| **Suivi** | Contrôle de l'avancement | Vérifier les fonctionnalités réalisées |
+| **Imprévu** | Problème inattendu | Erreur lors de l'enregistrement d'un bien |
 
 ---
 
-<!-- Note: Nous divisons le projet en petites étapes pour faciliter l'organisation et vérifier chaque résultat. -->
+<!-- Note: Pour faciliter le développement, nous divisons notre projet en petites tâches avec un résultat précis pour chacune. -->
 
 ## Découper le travail
 
 | Étape | Livrable vérifiable | Priorité |
 |---|---|---|
-| 1. Lire le besoin et lister les fonctions | Liste des exigences | Haute |
-| 2. Préparer l'interface et le formulaire | Écran avec champs nom et plateforme | Haute |
-| 3. Créer le modèle et le stockage JSON | Lecture et écriture des jeux | Haute |
-| 4. Relier l'interface à l'API | Ajout et affichage sans rechargement | Haute |
-| 5. Vérifier les cas usuels et corriger | Parcours d'ajout vérifié | Haute |
-| 6. Finaliser et remettre les livrables | Version documentée et déposée | Moyenne |
+| 1. Analyser les besoins | Liste des fonctionnalités | Haute |
+| 2. Concevoir la base de données | Modèle Agent, PropertyListing et PropertyType | Haute |
+| 3. Préparer l'interface | Formulaires et pages immobilières | Haute |
+| 4. Développer les fonctionnalités | Ajout et gestion des biens | Haute |
+| 5. Connecter la base de données | Enregistrement et récupération des données | Haute |
+| 6. Tester et finaliser | Version vérifiée et documentée | Moyenne |
 
 ---
 
-<!-- Note: Ce planning présente une répartition possible du travail sur cinq séances, avec une durée estimée pour chaque étape. -->
+<!-- Note: Voici un exemple de répartition du travail sur cinq séances. Les durées sont estimatives et peuvent être adaptées selon l'avancement réel. -->
 
 ## Exemple de planning sur cinq séances
 
 | Séance | Travail prévu | Durée estimée | Jalon |
 |---|---|---:|---|
-| 1 | Lire le besoin, découper et préparer l'interface | 2 h | Formulaire prêt |
-| 2 | Créer le modèle et la gestion du fichier JSON | 3 h | Données enregistrées |
-| 3 | Développer l'API et relier le formulaire | 3 h | Ajout fonctionnel |
-| 4 | Afficher les jeux et traiter les erreurs | 2 h | Parcours complet vérifié |
-| 5 | Corriger, documenter et déposer les livrables | 2 h | Remise finale |
+| 1 | Analyse des besoins et conception | 2 h | Conception préparée |
+| 2 | Création de la base de données | 3 h | Tables créées |
+| 3 | Développement de l'interface et des formulaires | 3 h | Formulaire prêt |
+| 4 | Développement PHP et connexion MySQL | 3 h | Ajout fonctionnel |
+| 5 | Tests, corrections et documentation | 2 h | Version finale vérifiée |
 
-**Total estimé : 12 heures** · Les dates exactes sont fixées à partir de l'échéance réelle.
+**Total estimé : 13 heures** · Les dates exactes dépendent de l'échéance du projet.
 
 ---
 
-<!-- Note: Nous donnons la priorité aux fonctionnalités principales et nous estimons le temps nécessaire pour chaque tâche. -->
+<!-- Note: Nous commençons par les fonctionnalités les plus importantes, comme l'ajout d'un bien immobilier, avant de passer aux améliorations secondaires. -->
 
 ## Prioriser et estimer
 
-- **Priorité haute :** les fonctions indispensables à la démonstration — enregistrer et afficher un jeu.
-- **Priorité moyenne :** améliorer la présentation après validation du parcours principal.
-- **Estimation :** découper une tâche trop large en petites étapes, puis prévoir une marge pour la vérification.
-- **Ordre conseillé :** besoin → données/API → interface connectée → vérification → finitions.
+- **Priorité haute :** les fonctionnalités principales, comme l'ajout et l'enregistrement d'un bien immobilier.
+- **Priorité moyenne :** améliorer l'affichage et l'expérience utilisateur.
+- **Estimation :** diviser les grandes fonctionnalités en petites tâches faciles à réaliser.
+- **Ordre conseillé :** analyse → base de données → interface → développement PHP → tests.
 
-> Une tâche est terminée quand son résultat peut être vérifié, pas seulement quand le temps prévu est écoulé.
+> Une fonctionnalité est terminée lorsque son fonctionnement est vérifié.
 
 ---
 
-<!-- Note: Après chaque séance, nous mettons à jour le tableau pour connaître l'avancement réel du projet. -->
+<!-- Note: Après chaque séance, nous pouvons mettre à jour ce tableau pour connaître les tâches terminées et celles qui restent à réaliser. -->
 
 ## Suivre l'avancement
 
@@ -133,64 +135,68 @@ Après chaque séance, mettre à jour un tableau simple :
 
 | Tâche | État | Temps prévu | Temps utilisé | Prochaine action |
 |---|---|---:|---:|---|
-| Formulaire d'ajout | Terminé | 2 h | 2 h | Relier à l'API |
-| Écriture JSON | En cours | 3 h | 2 h | Vérifier la réponse de l'API |
-| Affichage et vérification | À faire | 4 h | — | Tester ajout et affichage |
+| Analyse des besoins | Terminé | 2 h | 2 h | Vérifier la conception |
+| Conception de la base de données | En cours | 3 h | 2 h | Finaliser les relations |
+| Ajout d'un bien immobilier | À faire | 3 h | — | Développer le traitement PHP |
+| Tests et corrections | À faire | 2 h | — | Vérifier les fonctionnalités |
 
 **États possibles :** à faire · en cours · terminé · bloqué
 
 ---
 
-<!-- Note: Comparer les durées prévues et réelles permet de détecter les écarts et d'adapter le planning. -->
+<!-- Note: Comparer le temps prévu et le temps utilisé nous permet de comprendre les retards et d'adapter notre planning. -->
 
 ## Temps prévus et temps utilisés
 
-*Exemple de suivi pédagogique : les temps utilisés ci-dessous illustrent un écart possible et ne sont pas des mesures réelles du projet.*
+*Exemple de suivi pédagogique : les temps utilisés ci-dessous illustrent un écart possible et ne représentent pas des mesures réelles du projet.*
 
 | Étape | Prévu | Utilisé | Écart | Décision |
 |---|---:|---:|---:|---|
-| Préparer l'interface | 2 h | 2 h | 0 h | Garder le plan |
-| Écrire et lire le JSON | 3 h | 4 h | +1 h | Ajouter une vérification des données |
-| Relier l'API au formulaire | 3 h | 3 h | 0 h | Garder le plan |
-| Vérifier et corriger | 2 h | 2 h | 0 h | Conserver la marge restante |
+| Analyse des besoins | 2 h | 2 h | 0 h | Garder le planning |
+| Conception de la base de données | 3 h | 4 h | +1 h | Réorganiser les tâches |
+| Création de l'interface | 3 h | 3 h | 0 h | Garder le planning |
+| Développement PHP | 3 h | 4 h | +1 h | Prévoir une marge |
+| Tests et corrections | 2 h | 2 h | 0 h | Conserver la vérification |
 
-**Écart total : +1 h** · L'écart est signalé tôt et compensé en réordonnant les finitions non essentielles.
+**Écart total : +2 h** · Il faut adapter le planning pour éviter que le retard affecte la livraison finale.
 
 ---
 
-<!-- Note: Face à un imprévu, nous analysons le problème, évaluons son impact et adaptons notre organisation. -->
+<!-- Note: Prenons un exemple concret. Si l'enregistrement d'un bien immobilier ne fonctionne pas, nous devons identifier la cause et organiser une solution. -->
 
 ## Réagir à un imprévu
 
-**Situation d'exemple :** l'API reçoit des données dans un format différent de celui attendu par le stockage JSON.
+**Situation d'exemple :** lors de l'ajout d'un bien immobilier, les informations ne sont pas correctement enregistrées dans la base de données MySQL.
 
-1. **Signaler** le blocage et décrire le symptôme observé.
-2. **Évaluer** l'impact sur l'ajout et l'affichage des jeux.
-3. **Corriger** le format, puis vérifier la lecture et l'écriture.
-4. **Ajuster** le planning en réservant la priorité aux fonctions requises.
+1. **Identifier** le problème et vérifier les données envoyées par le formulaire.
+2. **Analyser** la cause : validation, requête PHP ou connexion à la base de données.
+3. **Corriger** le problème et tester à nouveau l'enregistrement.
+4. **Ajuster** le planning si la correction nécessite plus de temps.
 
-**À éviter :** cacher le retard, multiplier les tâches commencées ou supprimer la vérification finale.
+**À éviter :** ignorer les erreurs, retarder les tests ou commencer plusieurs tâches sans terminer les précédentes.
 
 ---
 
-<!-- Note: Quelques habitudes simples permettent de mieux gérer le temps et de travailler plus efficacement. -->
+<!-- Note: Pour mieux gérer notre temps, nous devons adopter quelques habitudes simples pendant toutes les étapes du développement. -->
 
 ## Les habitudes qui font gagner du temps
 
-- Lire la tâche et clarifier le résultat attendu avant de commencer.
-- Découper le travail, estimer chaque étape et garder une marge.
-- Commencer par les tâches prioritaires et limiter les distractions.
-- Mettre à jour l'état et les temps utilisés à chaque séance.
-- Signaler rapidement les problèmes et convenir d'une solution.
-- Vérifier les livrables avant de les déposer à l'échéance.
+- Comprendre les besoins avant de commencer le développement.
+- Diviser les fonctionnalités en petites tâches.
+- Commencer par les fonctionnalités prioritaires.
+- Organiser les tâches et respecter les échéances.
+- Tester chaque fonctionnalité après son développement.
+- Communiquer avec l'équipe pour éviter les blocages.
+- Suivre régulièrement l'avancement du projet.
+- Garder du temps pour les corrections et la documentation.
 
 ---
 
-<!-- Note: Pour conclure, une bonne gestion du temps permet de mieux organiser le travail et de respecter les délais du projet. -->
+<!-- Note: Pour conclure, une bonne gestion du temps nous aide à organiser le développement du Real Estate Portal, à respecter les priorités et à livrer un résultat de qualité. -->
 
 ## Conclusion
 
-La gestion du temps aide à transformer un objectif en **étapes réalisables**, à suivre les écarts et à agir avant qu'un retard ne compromette la remise.
+La gestion du temps permet de mieux organiser le développement du **Real Estate Portal**, de suivre les tâches et de réagir rapidement aux problèmes.
 
 ### Planifier · Prioriser · Suivre · Ajuster · Livrer
 
