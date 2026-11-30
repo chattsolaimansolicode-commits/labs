@@ -43,7 +43,7 @@ style: |
 
 <!-- Note: Voici les différentes étapes que nous allons suivre pour comprendre comment organiser et suivre le travail dans notre projet immobilier. -->
 
-## Parcours de la présentation
+## Plan
 
 1. Comprendre la gestion du temps et ses notions clés
 2. Découper le projet Real Estate Portal en tâches

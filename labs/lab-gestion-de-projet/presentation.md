@@ -83,7 +83,18 @@ De **l’idée au résultat** : organiser le travail pour réussir.
 
 ---
 
+## 02 · Plan
+1. **Introduction** — l’importance du sujet
+2. **Définition** — comprendre la gestion de projet
+3. **Problématique** — identifier les difficultés
+4. **Solutions** — découvrir les bonnes pratiques
+5. **Conclusion** — retenir les idées essentielles
+---
+
+
+
 ## 01 · Introduction
+# Déroulement de la présentation
 
 # Pourquoi la gestion de projet est-elle importante ?
 
@@ -92,17 +103,6 @@ De **l’idée au résultat** : organiser le travail pour réussir.
 - Sans organisation, même une bonne idée peut échouer.
 - La gestion de projet transforme les **objectifs en résultats concrets**.
 
----
-
-## 02 · Plan
-
-# Déroulement de la présentation
-
-1. **Introduction** — l’importance du sujet
-2. **Définition** — comprendre la gestion de projet
-3. **Problématique** — identifier les difficultés
-4. **Solutions** — découvrir les bonnes pratiques
-5. **Conclusion** — retenir les idées essentielles
 
 ---
 
