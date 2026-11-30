@@ -2,29 +2,72 @@
 marp: true
 theme: default
 paginate: true
-lang: fr-FR
-title: Gestion du temps — organiser un projet e-sport
+header: "Solicode N3 - Projet Imitation : Blog des lauréats"
 style: |
   section {
-    font-family: "Aptos", "Arial", sans-serif;
-    color: #17233b;
-    background: linear-gradient(135deg, #f7f9fc 0%, #edf3fb 100%);
-    padding: 52px 64px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #1f2937;
+    padding: 60px 80px;
   }
-  h1, h2 { color: #123b68; }
-  h1 { font-size: 1.75em; }
-  h2 { border-bottom: 3px solid #21a6a1; padding-bottom: 8px; }
-  strong { color: #087e79; }
-  table { font-size: 0.78em; }
-  th { background: #123b68; color: white; }
-  td, th { padding: 8px 12px; }
-  blockquote { border-left: 5px solid #21a6a1; color: #34445d; }
-  .logos img { height: 78px; }
+
+  section h1 {
+    font-size: 42px;
+    color: #0338ab;
+  }
+
+  section.plan ol {
+    font-size: 28px;
+    line-height: 1.35;
+  }
+
+  section.plan h1 {
+    font-size: 42px;
+    color: #2563eb;
+  }
+
+  section.blank {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #111827;
+    color: white;
+  }
+
+  section.blank h1 {
+    font-size: 52px;
+    color: white;
+  }
+
+  section.cover {
+    padding: 25px 80px;
+    text-align: center;
+  }
+
+  section.cover .logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-bottom: 30px;
+  }
+
+  section.cover .logos img {
+    height: 170px;
+    width: 280px;
+    object-fit: contain;
+  }
 ---
 
-<!-- _class: lead -->
+<!-- _class: lead cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
+
+<div class="logos">
+  <img src="images/ofppt-logo.png" alt="OFPPT">
+  <img src="images/solicode.png" alt="Solicode">
+</div>
 
 ## Série : Management
 
